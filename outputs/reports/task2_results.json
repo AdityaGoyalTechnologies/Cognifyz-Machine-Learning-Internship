@@ -1,0 +1,10 @@
+{
+  "tfidf_vocab_size": 5000,
+  "matrix_shape": [
+    9551,
+    5000
+  ],
+  "total_restaurants": 9551,
+  "unique_cities": 141,
+  "unique_cuisines": 146
+}

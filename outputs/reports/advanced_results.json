@@ -1,0 +1,98 @@
+{
+  "cv_results": {
+    "Linear Regression": {
+      "mean": 0.5106738123847971,
+      "std": 0.8769235117737552
+    },
+    "Decision Tree": {
+      "mean": 0.9762192193326935,
+      "std": 0.020321349476897777
+    },
+    "Random Forest": {
+      "mean": 0.9853111741790969,
+      "std": 0.01314439414815121
+    },
+    "Gradient Boosting": {
+      "mean": 0.9711585957244655,
+      "std": 0.011677806272273607
+    }
+  },
+  "tuning": {
+    "rf": {
+      "params": {
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "min_samples_split": 2,
+        "n_estimators": 200
+      },
+      "score": 0.9859090503963375
+    },
+    "gb": {
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 5,
+        "min_samples_split": 2,
+        "n_estimators": 200
+      },
+      "score": 0.9863966653176673
+    }
+  },
+  "comparison": [
+    {
+      "Model": "Linear Regression (Untuned)",
+      "MAE": 0.2079874786221881,
+      "RMSE": 0.287847875591265,
+      "R\u00b2": 0.9635973497599786
+    },
+    {
+      "Model": "Decision Tree (Untuned)",
+      "MAE": 0.10999476713762432,
+      "RMSE": 0.2074489339040269,
+      "R\u00b2": 0.9810927067371823
+    },
+    {
+      "Model": "Random Forest (Untuned)",
+      "MAE": 0.07338513867085297,
+      "RMSE": 0.13108609423796297,
+      "R\u00b2": 0.9924504651685297
+    },
+    {
+      "Model": "Gradient Boosting (Untuned)",
+      "MAE": 0.15078442062613406,
+      "RMSE": 0.21962814354131577,
+      "R\u00b2": 0.978807464123743
+    },
+    {
+      "Model": "Random Forest (Tuned)",
+      "MAE": 0.027785194579680348,
+      "RMSE": 0.055657912220238345,
+      "R\u00b2": 0.9986389917152892
+    },
+    {
+      "Model": "Gradient Boosting (Tuned)",
+      "MAE": 0.062077963110676496,
+      "RMSE": 0.08869550683612915,
+      "R\u00b2": 0.9965437099161722
+    }
+  ],
+  "pca_n_components_95": 12,
+  "feature_importance": {
+    "is_rated": 0.3319411921328158,
+    "popularity_score": 0.2355628725885324,
+    "vote_log": 0.22305607977833947,
+    "Votes": 0.18742789768177448,
+    "\u00ef\u00bb\u00bfRestaurant ID": 0.013082876659978813,
+    "Latitude": 0.0033537336424208776,
+    "Longitude": 0.0020336920540190775,
+    "geo_cluster": 0.0008384092199753538,
+    "Average Cost for two": 0.0007230056893461718,
+    "cost_log": 0.0006644749779391554,
+    "Has Online delivery": 0.0004192314629122894,
+    "cuisine_count": 0.00041159298617612173,
+    "Price range": 0.0003282115444018642,
+    "is_popular": 7.260911799176201e-05,
+    "Has Table booking": 7.152325390839007e-05,
+    "Is delivering now": 1.2597209468037787e-05,
+    "Switch to order menu": 0.0
+  }
+}
